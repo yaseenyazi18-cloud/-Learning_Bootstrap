@@ -1,0 +1,13 @@
+.container{
+    border:5px solid rebeccapurple;
+}
+.row{
+    border:5px solid  rgb(198, 37, 37);
+}
+.col-1,.col-2,.col-3,.col-4,.col-6{
+    border:2px solid burlywood ;background-color: rgb(66, 156, 66);
+    
+}
+.col-lg-3{
+    border: 3px solid rgb(152, 186, 105);background-color: antiquewhite;
+}

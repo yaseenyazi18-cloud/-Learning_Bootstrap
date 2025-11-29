@@ -1,0 +1,28 @@
+.container{
+    background-color: rgb(43, 208, 226);
+    height: 50px;
+}
+.container-fluid{
+    background-color: rgb(15, 123, 137);
+    height: 50px;
+}
+.container-sm{
+    background-color: #5d65d4;
+    height: 50px;
+}
+.container-md{
+    background-color: rgb(43, 226, 223);
+    height: 50px;
+}
+.container-lg{
+    background-color: rgb(165, 226, 43);
+    height: 50px;
+}
+.container-xl{
+    background-color: rgb(226, 43, 128);
+    height: 50px;
+}
+.container-xxl{
+    background-color: rgb(52, 43, 226);
+    height: 50px;
+}
